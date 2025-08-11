@@ -20,10 +20,3 @@ This project is a **template** to demonstrate how to build a web automation moni
 - Detects changes in availability content  
 - Sends desktop notifications on changes
 
----
-
-## Usage
-
-1. Install dependencies:
-```bash
-pip install -r requirements.txt
